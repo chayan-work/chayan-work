@@ -37,6 +37,7 @@ modelling, query performance and systems that are easy to operate.
 
 ### [Code Arena](https://github.com/chayan-work/Code-Arena)
 A LeetCode-style coding platform with real Java execution and a built-in interview-prep hub.
+*An AI-assisted learning project, built with Claude Code.*
 
 - **Backend:** Spring Boot 3, Spring Security + JWT, JPA, MySQL / H2
 - **Frontend:** React, Tailwind, Monaco editor
